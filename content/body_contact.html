@@ -39,10 +39,10 @@
 
 <br>
 
-  <form action="../cgi-bin/XiiFeedback.pl" method="POST">
-  <input type="hidden" name="subject" value="[ixi] feedback" />
-  <input type="hidden" name="recipient" value="ixi" />
-  <input type="hidden" name="redirect" value="index.html" />
+  <form action="https://formsubmit.co/info@ixi-software.net" method="POST" target="_top">
+  <input type="hidden" name="_subject" value="[ixi] feedback" />
+  <input type="hidden" name="_template" value="table" />
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
 
   <strong><font color="#006699">Feedback...</font></strong>
   
@@ -53,7 +53,7 @@
     </tr>
     <tr> 
      	<td height="20">Email (optional)</td>
-      <td><input type="text" name="email" size="32" /></td>
+      <td><input type="email" name="email" size="32" /></td>
     </tr>
       <td height="20">Project website (optional)</td>
       <td><input type="text" name="project_website" size="32" /></td>
@@ -67,18 +67,19 @@
       <td width="540"  height="26"> We are interested in your feedback, comments and suggestions (How do you use ixi software, what do you like or dislike? What is lacking?)</td>
     </tr>
     <tr> 
-      <td> <textarea name="comment_on_ixiquarks" cols="62" rows="6" onfocus="if(this.value=='other comments')this.value='';"></textarea> 
+      <td> <textarea required name="comment_on_ixiquarks" cols="62" rows="6" onfocus="if(this.value=='other comments')this.value='';"></textarea> 
       </td>
     </tr>
 
   </table>
 
   
+  <p>Messages are processed by <a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">FormSubmit</a> and sent to ixi by email. Please do not include sensitive personal information.</p>
   <!-- THE SUBMIT BUTTON -->
   
   <table>
     <tr> 
-      <td colspan="2"><input type="submit"  text="submit"/></td>
+      <td colspan="2"><input type="submit" value="Submit"/></td>
     </tr>
   </table>
   
