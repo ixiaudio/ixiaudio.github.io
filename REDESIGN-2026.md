@@ -17,3 +17,8 @@ Base: da9f143750bb2c2b40642461039c2265f6215091 (master, 15 Dec 2026).
 - Original auxiliary microsites, legacy navigation files, multimedia, surveys and CGI/PHP/Director files remain intact; Shockwave/Director plugins and server-side CGI/PHP do not work in modern browsers/GitHub Pages. Historical external URLs and large file downloads were not exhaustively tested.
 - Branch preview may be served through https://raw.githack.com/ixiaudio/ixiaudio.github.io/redesign-2026/index.html (third-party public repository proxy, not a second GitHub Pages deployment). Access could not be verified using available browser tools. Do not send personal information through a third-party preview.
 - No interactive desktop/mobile browser test yet: network access from the local browser environment is unavailable. Static path checks do not prove actual rendering.
+
+## Visual revision 2
+- Replaced the oversized slogan and decorative animation with the project's original descriptive text and a restrained use of the original texture.
+- Simplified the typography, navigation, software catalogue, historical pages and news; removed decorative panels and card backgrounds. The existing homepage destinations are all retained.
+- Removed unused canvas animation code; catalogue and archive filters unchanged. JavaScript syntax checked. Actual browser rendering not verified.
