@@ -12,7 +12,7 @@ const prefix=path.includes("content/archive/")?"../":"";
 const base=path==="index.html"?"content/":"./";
 const n=nav[g].replace(/(\b(?:src|href|background)\s*=\s*)(["'])(.*?)\2/gi,(m,k,q,v)=>k+q+(/^(?:[a-z][a-z0-9+.-]*:|\/|#)/i.test(v)?v:prefix+v)+q);
 const bg=attr(bh[0],"bgcolor")||"#fff",link=attr(bh[0],"link")||"#cc0000",visited=attr(bh[0],"vlink")||"#990000";
-return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><base href="'+base+'"><title>'+title+'</title><link rel="stylesheet" href="'+prefix+'modern.css">'+scripts+'<style>.ixi-main{background-color:'+bg+'}.ixi-main a:link{color:'+link+'}.ixi-main a:visited{color:'+visited+'}.ixi-nav a{color:#111}</style></head><body><div class="ixi-shell"><nav class="ixi-nav" aria-label="Main navigation">'+n+'</nav><main class="ixi-main" id="content">'+body+'</main></div></body></html>\n';
+return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><base href="'+base+'"><title>'+title+'</title><link rel="icon" type="image/x-icon" href="'+prefix+'../favicon.ico"><link rel="stylesheet" href="'+prefix+'modern.css">'+scripts+'<style>.ixi-main{background-color:'+bg+'}.ixi-main a:link{color:'+link+'}.ixi-main a:visited{color:'+visited+'}.ixi-nav a{color:#111}</style></head><body><div class="ixi-shell"><nav class="ixi-nav" aria-label="Main navigation">'+n+'</nav><main class="ixi-main" id="content">'+body+'</main></div></body></html>\n';
 }
 return {page,type};
 })()
