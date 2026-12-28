@@ -13,3 +13,8 @@ These notices apply to these web editions and the original program material and 
 The license here does not change the terms of the historical downloadable applications, other sections of the ixi website, the ixi name or logos as trademarks, or user-supplied media. Any older website wording prohibiting sale does not apply to the GPL-covered web editions.
 
 [Open the classic web archive](https://www.ixi-audio.net/classic-web-port/) · [ixi audio](https://www.ixi-audio.net/)
+
+
+### Early Shockwave experiments (2026-12-28)
+
+Six self-contained browser reconstructions from recovered original Director Score, Cast and Lingo: Cage (503 × 325), Dida (512 × 342), FunBoxes (800 × 600), Worms (640 × 480), Xmas and its archive variant (both 320 × 240). Original artwork and sound are embedded; browser rasterisation, timing and audio are approximations. The original DCR movies remain at their historical locations. Each port includes a GPL-3.0-or-later notice and the original movie path and SHA-256.
