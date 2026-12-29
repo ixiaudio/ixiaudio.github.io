@@ -11,3 +11,9 @@ The historical app ports are reconstructions: original resources, behavior, and 
 At widths below 765 CSS pixels, `content/modern.css` switches to a stacked layout with the original logo and palette, readable touch-sized navigation, wrapping section links, a fluid content column, and responsive legacy tables, images and contact form. The 765 × 410 desktop layout is unchanged. The classic web apps retain their own original fixed stages.
 
 For visual review on a desktop browser, open `tools/responsive-preview.html` after starting the local HTTP server. The test-only preview embeds a representative main site page at selectable viewport widths and reports horizontal page overflow. The main site itself does not use this iframe.
+
+## Maintenance of legacy entry URLs
+
+The historical `content/body_*.html` URLs and the public section URLs remain accessible. The following pairs contain the same HTML and should be updated together until the aliases are consolidated: `about.html` / `body_about.html`, `news.html` / `body_news.html`, `software.html` / `body_download.html`, `backyard.html` / `body_backyard.html`, `label.html` / `body_label.html`, `contact.html` / `body_contact.html`, and `links.html` / `body_links.html`. `content/index.html` also contains the software catalog. The anniversary is maintained only in the root `index.html`; its former two URLs redirect there.
+
+When repairing historic links, reuse an exact existing resource where possible. Do not silently substitute a different release for an unavailable download. Preserve original versions and the archival branch.
