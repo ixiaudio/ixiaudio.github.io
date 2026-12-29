@@ -91,6 +91,13 @@ img { max-width: 100%; }
     text-decoration: underline; text-underline-offset: 3px;
   }
 
+  /* Keep the anniversary separate from the chronological news archive. */
+  .ixi-nav > table > tbody > tr:nth-child(9) table tr.ixi-anniversary-link {
+    flex: 0 0 100%; border-bottom: 1px solid #86d4dc;
+  }
+  .ixi-nav > table > tbody > tr:nth-child(9) table tr.ixi-anniversary-link > td { padding-bottom: 0 !important; }
+  .ixi-nav > table > tbody > tr:nth-child(9) table tr.ixi-anniversary-link a { font-size: 14px; }
+
   /* Remove the fixed outer table and its pixel spacers. Real nested tables
      retain their row/column structure and are allowed to wrap their content. */
   .ixi-main {
