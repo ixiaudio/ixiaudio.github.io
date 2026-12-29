@@ -22,9 +22,14 @@ img { max-width: 100%; }
   body { display: block; min-height: 100vh; }
   .ixi-shell { display: block; width: 100%; height: auto; }
 
-  /* Logo + the original two rows of links. Use the same cyan/white/orange
-     palette, with readable mobile labels and 44px touch targets. */
-  .ixi-nav { background: #b3ecf3; overflow: visible; }
+  /* Keep the original artwork, logo and bitmap typography. The wider
+     invisible touch areas replace the former grid of rectangular buttons. */
+  .ixi-nav {
+    overflow: visible;
+    background: #fff url(images/bg_1.gif) no-repeat left top / 245px auto;
+    border-bottom: 1px solid #d8eaed;
+    padding-bottom: 6px;
+  }
   .ixi-nav > table, .ixi-nav > table > tbody {
     display: block; width: 100%; border: 0; margin: 0;
   }
@@ -34,76 +39,71 @@ img { max-width: 100%; }
   .ixi-nav > table > tbody > tr:nth-child(7) { display: block; }
   .ixi-nav > table > tbody > tr:nth-child(3) > td {
     display: flex; justify-content: flex-end; align-items: center;
-    min-height: 52px; padding: 0 16px; box-sizing: border-box;
+    min-height: 62px; padding: 0 18px; box-sizing: border-box;
   }
   .ixi-nav img[src$="/ixi_logo.gif"] { width: 44px; height: 28px; margin: 0; }
   .ixi-nav > table > tbody > tr:nth-child(5) > td,
   .ixi-nav > table > tbody > tr:nth-child(7) > td {
-    display: grid; background: #fff; border-bottom: 1px solid #b3ecf3;
+    display: flex; justify-content: center; align-items: center;
+    flex-wrap: wrap; box-sizing: border-box;
+    width: min(calc(100% - 24px), 420px); margin: 0 12px 0 auto;
+    background: rgba(255,255,255,.94);
   }
-  .ixi-nav > table > tbody > tr:nth-child(5) > td { grid-template-columns: repeat(3,minmax(0,1fr)); }
-  .ixi-nav > table > tbody > tr:nth-child(7) > td { grid-template-columns: repeat(4,minmax(0,1fr)); }
   .ixi-nav > table > tbody > tr:nth-child(5) > td > img,
   .ixi-nav > table > tbody > tr:nth-child(7) > td > img { display: none; }
+  .ixi-nav > table > tbody > tr:nth-child(5) > td > img[src$="/divider.gif"],
+  .ixi-nav > table > tbody > tr:nth-child(7) > td > img[src$="/divider.gif"] {
+    display: block; width: 1px; height: 10px; opacity: .7;
+  }
   .ixi-nav > table > tbody > tr:nth-child(5) > td > a,
   .ixi-nav > table > tbody > tr:nth-child(7) > td > a {
-    position: relative; display: flex; justify-content: center; align-items: center;
-    min-width: 0; min-height: 44px; box-sizing: border-box; padding: 5px 2px;
-    font: 600 12px/1.2 Verdana,Geneva,Arial,Helvetica,sans-serif;
-    text-decoration: none; text-align: center; border-inline-end: 1px solid #b3ecf3;
-    border-bottom: 2px solid transparent;
+    flex: 0 0 auto; display: flex; justify-content: center; align-items: center;
+    box-sizing: border-box; min-width: 44px; min-height: 44px;
+    padding: 0 6px; text-decoration: none; text-align: center;
   }
-  .ixi-nav > table > tbody > tr:nth-child(5) > td > a:last-child,
-  .ixi-nav > table > tbody > tr:nth-child(7) > td > a:last-child { border-inline-end: 0; }
-  /* Keep the original ALT text accessible; only the 7px image is visually hidden. */
   .ixi-nav a > img[name] {
-    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-    overflow: hidden; clip: rect(0,0,0,0); clip-path: inset(50%); white-space: nowrap;
-  }
-  .ixi-nav a:has(> img[name="about"])::after { content: "ABOUT"; content: "ABOUT" / ""; }
-  .ixi-nav a:has(> img[name="news"])::after { content: "NEWS"; content: "NEWS" / ""; }
-  .ixi-nav a:has(> img[name="software"])::after { content: "SOFTWARE"; content: "SOFTWARE" / ""; }
-  .ixi-nav a:has(> img[name="label"])::after { content: "LABEL"; content: "LABEL" / ""; }
-  .ixi-nav a:has(> img[name="contact"])::after { content: "CONTACT"; content: "CONTACT" / ""; }
-  .ixi-nav a:has(> img[name="backyard"])::after { content: "BACKYARD"; content: "BACKYARD" / ""; }
-  .ixi-nav a:has(> img[name="links"])::after { content: "LINKS"; content: "LINKS" / ""; }
-  .ixi-nav a:has(> img[src$="_over.gif"]) {
-    background: #fff3e8; border-bottom-color: #f60; color: #733000;
+    display: block; width: auto; height: clamp(9px, 2.8vw, 11px);
+    max-width: none; image-rendering: pixelated;
   }
   .ixi-nav a:focus-visible { outline-offset: -3px; }
 
-  /* The contextual submenu (news archives, about, label, backyard) wraps
-     instead of occupying a tall column. No submenu means no empty band. */
+  /* Keep contextual links as a fine, right-aligned text list, just as
+     on the original. Wrap only when the screen is narrow. */
   .ixi-nav > table > tbody > tr:nth-child(9):has(a) { display: block; }
-  .ixi-nav > table > tbody > tr:nth-child(9) > td { display: block; padding: 4px 12px; }
+  .ixi-nav > table > tbody > tr:nth-child(9) > td {
+    display: block; box-sizing: border-box;
+    width: min(calc(100% - 24px), 440px); margin: 0 12px 0 auto;
+    padding: 2px 0 0;
+  }
   .ixi-nav > table > tbody > tr:nth-child(9) table { display: block; width: 100%; }
   .ixi-nav > table > tbody > tr:nth-child(9) table > tbody {
-    display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0 8px;
+    display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 2px;
   }
   .ixi-nav > table > tbody > tr:nth-child(9) table tr,
   .ixi-nav > table > tbody > tr:nth-child(9) table td { display: none; }
   .ixi-nav > table > tbody > tr:nth-child(9) table tr:has(a),
-  .ixi-nav > table > tbody > tr:nth-child(9) table td:has(a) { display: block; text-align: left; }
+  .ixi-nav > table > tbody > tr:nth-child(9) table td:has(a) { display: block; text-align: right; }
   .ixi-nav > table > tbody > tr:nth-child(9) table td > br { display: none; }
   .ixi-nav > table > tbody > tr:nth-child(9) a {
-    display: flex; align-items: center; min-height: 44px; padding: 0 6px;
-    font: 13px/1.3 Verdana,Geneva,Arial,Helvetica,sans-serif;
-    text-decoration: underline; text-underline-offset: 3px;
+    display: flex; align-items: center; justify-content: flex-end;
+    box-sizing: border-box; min-height: 36px; min-width: 44px; padding: 0 4px;
+    font: 11px/1.3 Verdana,Geneva,Arial,Helvetica,sans-serif;
+    text-decoration: underline; text-underline-offset: 2px;
   }
 
-  /* Keep the anniversary separate from the chronological news archive. */
+  /* Anniversary has its own line, separated from the dated entries. */
   .ixi-nav > table > tbody > tr:nth-child(9) table tr.ixi-anniversary-link {
-    flex: 0 0 100%; border-bottom: 1px solid #86d4dc;
+    flex: 0 0 100%; margin-top: 2px;
   }
   .ixi-nav > table > tbody > tr:nth-child(9) table tr.ixi-anniversary-link > td { padding-bottom: 0 !important; }
-  .ixi-nav > table > tbody > tr:nth-child(9) table tr.ixi-anniversary-link a { font-size: 14px; }
+  .ixi-nav > table > tbody > tr:nth-child(9) table tr.ixi-anniversary-link a { font-size: 12px; }
 
   /* Remove the fixed outer table and its pixel spacers. Real nested tables
      retain their row/column structure and are allowed to wrap their content. */
   .ixi-main {
     box-sizing: border-box; width: 100%; max-width: 680px; margin: 0 auto;
-    overflow: visible; padding: 12px 16px 32px;
-    font-size: 15px; line-height: 1.65; overflow-wrap: anywhere;
+    overflow: visible; padding: 15px 16px 32px;
+    font-size: 14px; line-height: 1.45; overflow-wrap: anywhere;
   }
   .ixi-main > table, .ixi-main > table > tbody,
   .ixi-main > table > tbody > tr, .ixi-main > table > tbody > tr > td {
@@ -147,4 +147,19 @@ img { max-width: 100%; }
   }
   .ixi-main input[type="text"], .ixi-main input[type="email"], .ixi-main textarea { width: 100%; }
   .ixi-main textarea { min-height: 132px; resize: vertical; }
+}
+
+
+/* Fit the five dated archive links into a single compact row even on
+   the smallest normal phone widths; the anniversary keeps its own line. */
+@media (max-width: 360px) {
+  .ixi-nav > table > tbody > tr:nth-child(9) table > tbody:has(> .ixi-anniversary-link) {
+    gap: 0;
+  }
+  .ixi-nav > table > tbody > tr:nth-child(9) table tr:not(.ixi-anniversary-link) a {
+    padding-inline: 2px;
+  }
+  .ixi-nav > table > tbody > tr:nth-child(9) table > tbody:has(> .ixi-anniversary-link) > tr:not(.ixi-anniversary-link) a {
+    font-size: 10px;
+  }
 }
