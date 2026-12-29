@@ -21,13 +21,17 @@ Much of this is historical material, preserved for archival and research purpose
 
 | Path | Contents |
 | --- | --- |
-| `index.html` | Entry page (frameset that loads the pages in `content/`) |
+| `index.html` | Entry page (original-style HTML/CSS layout without frames) |
 | `content/` | Main pages, images, downloads and news archive |
 | `classic-web-port/` | Browser versions of the original applications |
 | `ixilang/`, `ixiquarks/` | ixi lang and ixiQuarks |
 | `txalaparta/`, `survey/`, `pidgin/` | Research and other projects |
 | `cgi-bin/` | Perl scripts from the former server, kept as an archive (GitHub Pages does not run them) |
 | `CNAME` | Custom domain for GitHub Pages |
+
+## Branch status
+
+`master` is the production and active development branch. The main website now uses HTML and CSS without frames. The original framed site as of 29 December 2026 is preserved in [`archive-frames-2026-12-29`](https://github.com/ixiaudio/ixiaudio.github.io/tree/archive-frames-2026-12-29). The former `modern-original-2026` preview branch is no longer maintained separately.
 
 ## Running it locally
 
