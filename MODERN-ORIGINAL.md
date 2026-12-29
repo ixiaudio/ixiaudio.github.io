@@ -5,3 +5,9 @@ The main site pages preserve the original fixed desktop layout, menu graphics an
 This branch includes the latest classic web ports and Junk pages, original favicon, compact menu spacing, historical link notices and restored metadata. Original download files remain unchanged. The live site remains on the classic master branch; this branch is prepared for review, not published.
 
 The historical app ports are reconstructions: original resources, behavior, and full audio and MIDI/OSC operation may differ. Historical links may remain unavailable. Syntax and internal references were checked; full interactive fidelity and mobile behavior require manual testing.
+
+## Mobile layout
+
+At widths below 765 CSS pixels, `content/modern.css` switches to a stacked layout with the original logo and palette, readable touch-sized navigation, wrapping section links, a fluid content column, and responsive legacy tables, images and contact form. The 765 × 410 desktop layout is unchanged. The classic web apps retain their own original fixed stages.
+
+For visual review on a desktop browser, open `tools/responsive-preview.html` after starting the local HTTP server. The test-only preview embeds a representative main site page at selectable viewport widths and reports horizontal page overflow. The main site itself does not use this iframe.

@@ -1,6 +1,143 @@
-html{color:#000;background:#fff}body{margin:0;font:11px Verdana,Geneva,Arial,Helvetica,sans-serif;min-height:100vh;display:grid;place-items:center}.ixi-shell{display:grid;grid-template-columns:256px minmax(0,1fr);width:min(765px,100%);height:min(410px,100dvh);min-height:0}.ixi-nav{background:#b3ecf3 url(images/bg_1.gif) no-repeat left top;overflow:auto;min-width:0}.ixi-main{min-width:0;overflow:auto;background:white;overflow-wrap:anywhere;scrollbar-color:#99ccff white}td{font:inherit}a:focus-visible{outline:2px solid #006699;outline-offset:2px}img{max-width:100%}.ixi-main table{max-width:100%}.ixi-main a{overflow-wrap:anywhere}.ixi-main iframe{max-width:100%}.ixi-nav img{vertical-align:baseline}.ixi-main pre{white-space:pre-wrap}@media(max-width:680px){body{display:block}.ixi-shell{display:block;width:100%;height:auto}.ixi-nav{background-repeat:repeat-x;max-height:none;min-height:0;padding-bottom:10px}.ixi-main{overflow:visible;padding:0 12px 24px;font-size:13px;line-height:1.55}.ixi-main table{width:100%!important;max-width:100%;table-layout:auto}.ixi-main td{min-width:0}.ixi-main img{max-width:100%}.ixi-main embed,.ixi-main object,.ixi-main video{max-width:100%}}
-@media(max-width:680px){.ixi-main img:not([src$="pix.gif"]):not([src$="white.gif"]){height:auto}.ixi-main img[src$="pix.gif"]{max-width:100%}}
+html { color: #000; background: #fff; }
+body { margin: 0; font: 11px Verdana,Geneva,Arial,Helvetica,sans-serif; min-height: 100vh; display: grid; place-items: center; }
+.ixi-shell { display: grid; grid-template-columns: 256px minmax(0,1fr); width: min(765px,100%); height: min(410px,100dvh); min-height: 0; }
+.ixi-nav { background: #b3ecf3 url(images/bg_1.gif) no-repeat left top; overflow: auto; min-width: 0; }
+.ixi-main { min-width: 0; overflow: auto; background: white; overflow-wrap: anywhere; scrollbar-color: #99ccff white; }
+td { font: inherit; }
+a:focus-visible { outline: 2px solid #006699; outline-offset: 2px; }
+img { max-width: 100%; }
+.ixi-main table { max-width: 100%; }
+.ixi-main a { overflow-wrap: anywhere; }
+.ixi-main iframe { max-width: 100%; }
+.ixi-nav img { vertical-align: baseline; }
+.ixi-main pre { white-space: pre-wrap; }
 
 /* Preserve the image-only menu's original 7px rows and 5px gap in standards mode. */
-.ixi-nav>table>tbody>tr:nth-child(-n+8)>td{font-size:0;line-height:0}
-.ixi-nav>table>tbody>tr:nth-child(-n+8)>td img{vertical-align:top}
+.ixi-nav>table>tbody>tr:nth-child(-n+8)>td { font-size: 0; line-height: 0; }
+.ixi-nav>table>tbody>tr:nth-child(-n+8)>td img { vertical-align: top; }
+
+/* The original 765px-wide desktop composition is unchanged. The tables in
+   the header and the outer content table serve as layout, not tabular data. */
+@media (max-width: 764px) {
+  body { display: block; min-height: 100vh; }
+  .ixi-shell { display: block; width: 100%; height: auto; }
+
+  /* Logo + the original two rows of links. Use the same cyan/white/orange
+     palette, with readable mobile labels and 44px touch targets. */
+  .ixi-nav { background: #b3ecf3; overflow: visible; }
+  .ixi-nav > table, .ixi-nav > table > tbody {
+    display: block; width: 100%; border: 0; margin: 0;
+  }
+  .ixi-nav > table > tbody > tr { display: none; }
+  .ixi-nav > table > tbody > tr:nth-child(3),
+  .ixi-nav > table > tbody > tr:nth-child(5),
+  .ixi-nav > table > tbody > tr:nth-child(7) { display: block; }
+  .ixi-nav > table > tbody > tr:nth-child(3) > td {
+    display: flex; justify-content: flex-end; align-items: center;
+    min-height: 52px; padding: 0 16px; box-sizing: border-box;
+  }
+  .ixi-nav img[src$="/ixi_logo.gif"] { width: 44px; height: 28px; margin: 0; }
+  .ixi-nav > table > tbody > tr:nth-child(5) > td,
+  .ixi-nav > table > tbody > tr:nth-child(7) > td {
+    display: grid; background: #fff; border-bottom: 1px solid #b3ecf3;
+  }
+  .ixi-nav > table > tbody > tr:nth-child(5) > td { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .ixi-nav > table > tbody > tr:nth-child(7) > td { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .ixi-nav > table > tbody > tr:nth-child(5) > td > img,
+  .ixi-nav > table > tbody > tr:nth-child(7) > td > img { display: none; }
+  .ixi-nav > table > tbody > tr:nth-child(5) > td > a,
+  .ixi-nav > table > tbody > tr:nth-child(7) > td > a {
+    position: relative; display: flex; justify-content: center; align-items: center;
+    min-width: 0; min-height: 44px; box-sizing: border-box; padding: 5px 2px;
+    font: 600 12px/1.2 Verdana,Geneva,Arial,Helvetica,sans-serif;
+    text-decoration: none; text-align: center; border-inline-end: 1px solid #b3ecf3;
+    border-bottom: 2px solid transparent;
+  }
+  .ixi-nav > table > tbody > tr:nth-child(5) > td > a:last-child,
+  .ixi-nav > table > tbody > tr:nth-child(7) > td > a:last-child { border-inline-end: 0; }
+  /* Keep the original ALT text accessible; only the 7px image is visually hidden. */
+  .ixi-nav a > img[name] {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0,0,0,0); clip-path: inset(50%); white-space: nowrap;
+  }
+  .ixi-nav a:has(> img[name="about"])::after { content: "ABOUT"; content: "ABOUT" / ""; }
+  .ixi-nav a:has(> img[name="news"])::after { content: "NEWS"; content: "NEWS" / ""; }
+  .ixi-nav a:has(> img[name="software"])::after { content: "SOFTWARE"; content: "SOFTWARE" / ""; }
+  .ixi-nav a:has(> img[name="label"])::after { content: "LABEL"; content: "LABEL" / ""; }
+  .ixi-nav a:has(> img[name="contact"])::after { content: "CONTACT"; content: "CONTACT" / ""; }
+  .ixi-nav a:has(> img[name="backyard"])::after { content: "BACKYARD"; content: "BACKYARD" / ""; }
+  .ixi-nav a:has(> img[name="links"])::after { content: "LINKS"; content: "LINKS" / ""; }
+  .ixi-nav a:has(> img[src$="_over.gif"]) {
+    background: #fff3e8; border-bottom-color: #f60; color: #733000;
+  }
+  .ixi-nav a:focus-visible { outline-offset: -3px; }
+
+  /* The contextual submenu (news archives, about, label, backyard) wraps
+     instead of occupying a tall column. No submenu means no empty band. */
+  .ixi-nav > table > tbody > tr:nth-child(9):has(a) { display: block; }
+  .ixi-nav > table > tbody > tr:nth-child(9) > td { display: block; padding: 4px 12px; }
+  .ixi-nav > table > tbody > tr:nth-child(9) table { display: block; width: 100%; }
+  .ixi-nav > table > tbody > tr:nth-child(9) table > tbody {
+    display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0 8px;
+  }
+  .ixi-nav > table > tbody > tr:nth-child(9) table tr,
+  .ixi-nav > table > tbody > tr:nth-child(9) table td { display: none; }
+  .ixi-nav > table > tbody > tr:nth-child(9) table tr:has(a),
+  .ixi-nav > table > tbody > tr:nth-child(9) table td:has(a) { display: block; text-align: left; }
+  .ixi-nav > table > tbody > tr:nth-child(9) table td > br { display: none; }
+  .ixi-nav > table > tbody > tr:nth-child(9) a {
+    display: flex; align-items: center; min-height: 44px; padding: 0 6px;
+    font: 13px/1.3 Verdana,Geneva,Arial,Helvetica,sans-serif;
+    text-decoration: underline; text-underline-offset: 3px;
+  }
+
+  /* Remove the fixed outer table and its pixel spacers. Real nested tables
+     retain their row/column structure and are allowed to wrap their content. */
+  .ixi-main {
+    box-sizing: border-box; width: 100%; max-width: 680px; margin: 0 auto;
+    overflow: visible; padding: 12px 16px 32px;
+    font-size: 15px; line-height: 1.65; overflow-wrap: anywhere;
+  }
+  .ixi-main > table, .ixi-main > table > tbody,
+  .ixi-main > table > tbody > tr, .ixi-main > table > tbody > tr > td {
+    display: block; width: auto !important; height: auto; box-sizing: border-box;
+  }
+  .ixi-main > table > tbody > tr > td[width="10"] { display: none; }
+  .ixi-main > table > tbody > tr > td:empty { display: none; }
+  .ixi-main img[src$="/pix.gif"][width="470"],
+  .ixi-main img[src$="/pix.gif"][width="370"],
+  .ixi-main img[src$="/pix.gif"][width="338"],
+  .ixi-main img[src$="/pix.gif"][width="250"],
+  .ixi-main img[src$="/pix.gif"][width="230"],
+  .ixi-main img[src$="/pix.gif"][width="100"] { display: none; }
+  .ixi-main img[src$="/pix.gif"][width="1"] { max-height: 12px; }
+  .ixi-main img { max-width: 100%; box-sizing: border-box; }
+  .ixi-main img:not([src$="/pix.gif"]):not([src$="/white.gif"]) { height: auto; }
+  .ixi-main a { text-underline-offset: 2px; }
+  .ixi-main p { margin: 0 0 1em; }
+  .ixi-main table table { width: 100% !important; max-width: 100%; table-layout: fixed; }
+  .ixi-main table table td { min-width: 0; padding: 4px; font-size: 13px; overflow-wrap: anywhere; white-space: normal; }
+  /* Software catalog: preserve the name and the original strip image. */
+  .ixi-main table table:has(img[width="240"][height="30"]) { table-layout: auto; }
+  .ixi-main table table:has(img[width="240"][height="30"]) td:first-child:not([colspan]) { width: 30%; }
+  .ixi-main table table:has(img[width="240"][height="30"]) td:nth-child(2) { width: 70%; }
+  .ixi-main table table a:has(img[width="240"][height="30"]) { display: flex; align-items: center; min-height: 44px; }
+  .ixi-main iframe, .ixi-main embed, .ixi-main object, .ixi-main video, .ixi-main canvas { max-width: 100%; }
+  .ixi-main pre { overflow-wrap: anywhere; word-break: break-word; }
+  .ixi-main blockquote { margin-inline: 1em 0; }
+  .ixi-main ul, .ixi-main ol { padding-inline-start: 1.5em; }
+
+  /* The historic form uses fixed-width cells and a 62-column textarea. */
+  .ixi-main form { margin: 0; max-width: 100%; }
+  .ixi-main form table, .ixi-main form tbody, .ixi-main form tr, .ixi-main form td {
+    display: block; width: 100% !important; height: auto; box-sizing: border-box;
+    padding: 0; border-spacing: 0;
+  }
+  .ixi-main form tr { margin: 8px 0; }
+  .ixi-main input:not([type="hidden"]), .ixi-main textarea, .ixi-main select {
+    box-sizing: border-box; min-width: 0; max-width: 100%; min-height: 44px;
+    padding: 8px; font: 16px/1.4 Verdana,Geneva,Arial,Helvetica,sans-serif;
+  }
+  .ixi-main input[type="text"], .ixi-main input[type="email"], .ixi-main textarea { width: 100%; }
+  .ixi-main textarea { min-height: 132px; resize: vertical; }
+}
