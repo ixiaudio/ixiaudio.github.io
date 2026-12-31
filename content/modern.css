@@ -170,13 +170,4 @@ img { max-width: 100%; }
    and participates in grid layout so the composition remains centered. */
 @media (min-width: 1000px) and (min-height: 560px) {
   .ixi-shell { zoom: 1.25; }
-
-  /* Keep the original small bitmap lettering and logo crisp at desktop scale.
-     Screenshots, photographs and the sidebar artwork retain normal smoothing. */
-  .ixi-nav a > img[name],
-  .ixi-nav img[src$="/ixi_logo.gif"],
-  .ixi-main img[src*="/text_"][src$=".gif"] {
-    image-rendering: crisp-edges;
-    image-rendering: pixelated;
-  }
 }
