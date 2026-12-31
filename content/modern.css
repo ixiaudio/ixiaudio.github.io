@@ -170,4 +170,52 @@ img { max-width: 100%; }
    and participates in grid layout so the composition remains centered. */
 @media (min-width: 1000px) and (min-height: 560px) {
   .ixi-shell { zoom: 1.25; }
+
+  /* Scalable redraws of the original bitmap lettering, with the original
+     GIFs retained for the historical and mobile layouts. */
+  .ixi-shell img[src$="/about_off.gif"] { content: url("images/vector/about_off.svg"); }
+  .ixi-shell img[src$="/about_over.gif"] { content: url("images/vector/about_over.svg"); }
+  .ixi-shell img[src$="/backyard_off.gif"] { content: url("images/vector/backyard_off.svg"); }
+  .ixi-shell img[src$="/backyard_over.gif"] { content: url("images/vector/backyard_over.svg"); }
+  .ixi-shell img[src$="/contact_off.gif"] { content: url("images/vector/contact_off.svg"); }
+  .ixi-shell img[src$="/contact_over.gif"] { content: url("images/vector/contact_over.svg"); }
+  .ixi-shell img[src$="/ixi_logo.gif"] { content: url("images/vector/ixi_logo.svg"); }
+  .ixi-shell img[src$="/label_off.gif"] { content: url("images/vector/label_off.svg"); }
+  .ixi-shell img[src$="/label_over.gif"] { content: url("images/vector/label_over.svg"); }
+  .ixi-shell img[src$="/links_off.gif"] { content: url("images/vector/links_off.svg"); }
+  .ixi-shell img[src$="/links_over.gif"] { content: url("images/vector/links_over.svg"); }
+  .ixi-shell img[src$="/news_off.gif"] { content: url("images/vector/news_off.svg"); }
+  .ixi-shell img[src$="/news_over.gif"] { content: url("images/vector/news_over.svg"); }
+  .ixi-shell img[src$="/software_off.gif"] { content: url("images/vector/software_off.svg"); }
+  .ixi-shell img[src$="/software_over.gif"] { content: url("images/vector/software_over.svg"); }
+  .ixi-shell img[src$="/text_about_ixi.gif"] { content: url("images/vector/text_about_ixi.svg"); }
+  .ixi-shell img[src$="/text_aurora.gif"] { content: url("images/vector/text_aurora.svg"); }
+  .ixi-shell img[src$="/text_backyard.gif"] { content: url("images/vector/text_backyard.svg"); }
+  .ixi-shell img[src$="/text_connector.gif"] { content: url("images/vector/text_connector.svg"); }
+  .ixi-shell img[src$="/text_contact.gif"] { content: url("images/vector/text_contact.svg"); }
+  .ixi-shell img[src$="/text_crystals.gif"] { content: url("images/vector/text_crystals.svg"); }
+  .ixi-shell img[src$="/text_donations.gif"] { content: url("images/vector/text_donations.svg"); }
+  .ixi-shell img[src$="/text_download.gif"] { content: url("images/vector/text_download.svg"); }
+  .ixi-shell img[src$="/text_grid.gif"] { content: url("images/vector/text_grid.svg"); }
+  .ixi-shell img[src$="/text_label.gif"] { content: url("images/vector/text_label.svg"); }
+  .ixi-shell img[src$="/text_lauki.gif"] { content: url("images/vector/text_lauki.svg"); }
+  .ixi-shell img[src$="/text_layers.gif"] { content: url("images/vector/text_layers.svg"); }
+  .ixi-shell img[src$="/text_links.gif"] { content: url("images/vector/text_links.svg"); }
+  .ixi-shell img[src$="/text_live.gif"] { content: url("images/vector/text_live.svg"); }
+  .ixi-shell img[src$="/text_micromog.gif"] { content: url("images/vector/text_micromog.svg"); }
+  .ixi-shell img[src$="/text_micworld.gif"] { content: url("images/vector/text_micworld.svg"); }
+  .ixi-shell img[src$="/text_news_events.gif"] { content: url("images/vector/text_news_events.svg"); }
+  .ixi-shell img[src$="/text_north.gif"] { content: url("images/vector/text_north.svg"); }
+  .ixi-shell img[src$="/text_picker.gif"] { content: url("images/vector/text_picker.svg"); }
+  .ixi-shell img[src$="/text_requests.gif"] { content: url("images/vector/text_requests.svg"); }
+  .ixi-shell img[src$="/text_slicer.gif"] { content: url("images/vector/text_slicer.svg"); }
+  .ixi-shell img[src$="/text_software.gif"] { content: url("images/vector/text_software.svg"); }
+  .ixi-shell img[src$="/text_spindrum.gif"] { content: url("images/vector/text_spindrum.svg"); }
+  .ixi-shell img[src$="/text_stock.gif"] { content: url("images/vector/text_stock.svg"); }
+  .ixi-shell img[src$="/text_studio.gif"] { content: url("images/vector/text_studio.svg"); }
+  .ixi-shell img[src$="/text_teaser.gif"] { content: url("images/vector/text_teaser.svg"); }
+  .ixi-shell img[src$="/text_tracker.gif"] { content: url("images/vector/text_tracker.svg"); }
+  .ixi-shell img[src$="/text_tree.gif"] { content: url("images/vector/text_tree.svg"); }
+  .ixi-shell img[src$="/text_various.gif"] { content: url("images/vector/text_various.svg"); }
+  .ixi-shell img[src$="/text_virus.gif"] { content: url("images/vector/text_virus.svg"); }
 }
