@@ -164,3 +164,10 @@ img { max-width: 100%; }
     font-size: 10px;
   }
 }
+
+/* Enlarge the historic desktop composition on screens with room for it.
+   CSS zoom scales the original bitmap artwork, typography and panes together,
+   and participates in grid layout so the composition remains centered. */
+@media (min-width: 1000px) and (min-height: 560px) {
+  .ixi-shell { zoom: 1.25; }
+}
